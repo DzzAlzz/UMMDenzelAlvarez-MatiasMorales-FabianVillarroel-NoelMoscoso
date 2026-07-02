@@ -1,0 +1,11 @@
+Mejoras que se implementaron
+
+1- Detalle dinamico de tortas
+Se agrego un panel de detalle que cambia con JavaScript al presionar el boton Ver detalle. Se utiliza createElement y append para crear contenido desde JS.
+
+2- Lista de tortas seleccionadas
+Se agrego una lista donde el usuario puede agregar tortas y eliminarlas. Se utiliza appendChild y removeChild para manejar elementos dinamicos.
+
+
+3- Mejora visual
+Se ordenaron colores, tarjetas, imagenes y navegacion para que la pagina sea mas facil de usar.

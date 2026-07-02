@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasteleria Dulce Sabor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Pasteleria Dulce Sabor</h1>
+    <p>Tortas disponibles para diferentes ocasiones</p>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="registro.html">Registro</a>
+    </nav>
+</header>
+
+<main class="contenedor">
+
+    <section class="tarjeta">
+        <h2>Catalogo de tortas</h2>
+        <p>Busca una torta por nombre o selecciona una para verla en detalle</p>
+
+        <div class="buscador">
+            <label for="buscar">Buscar torta</label>
+            <input type="text" id="buscar" placeholder="Ej: chocolate, navidad, merengue">
+            <button type="button" id="btnLimpiar">Limpiar</button>
+        </div>
+
+        <p id="resultadoBusqueda">Escribe para filtrar las tortas</p>
+    </section>
+
+    <section class="catalogo" id="catalogo">
+        <article class="producto" data-nombre="chocolate" data-precio="15000" data-desc="Torta cubierta de chocolate y rellena con manjar.">
+            <img src="img/e2928ff551a360cdadb4e5a2528841b7.jpg" alt="Torta de chocolate">
+            <h3>Torta Chocolate</h3>
+            <p>Chocolate con manjar.</p>
+            <button type="button" class="btnDetalle">Ver detalle</button>
+            <button type="button" class="btnAgregar">Agregar</button>
+        </article>
+
+        <article class="producto" data-nombre="mil hojas" data-precio="18000" data-desc="Torta con varias capas, manjar y crema pastelera.">
+            <img src="img/images.jpeg" alt="Torta mil hojas">
+            <h3>Torta Mil Hojas</h3>
+            <p>Capas con manjar.</p>
+            <button type="button" class="btnDetalle">Ver detalle</button>
+            <button type="button" class="btnAgregar">Agregar</button>
+        </article>
+
+        <article class="producto" data-nombre="merengue" data-precio="16000" data-desc="Torta de merengue con crema pastelera.">
+            <img src="img/images (1).jpeg" alt="Torta de merengue">
+            <h3>Torta de Merengue</h3>
+            <p>Merengue y crema.</p>
+            <button type="button" class="btnDetalle">Ver detalle</button>
+            <button type="button" class="btnAgregar">Agregar</button>
+        </article>
+
+        <article class="producto" data-nombre="bodas" data-precio="35000" data-desc="Torta especial para bodas y celebraciones.">
+            <img src="img/images (2).jpeg" alt="Torta de bodas">
+            <h3>Torta de Bodas</h3>
+            <p>Especial para novios</p>
+            <button type="button" class="btnDetalle">Ver detalle</button>
+            <button type="button" class="btnAgregar">Agregar</button>
+        </article>
+
+        <article class="producto" data-nombre="halloween" data-precio="20000" data-desc="Torta tematica de Halloween con sabor a cereza.">
+            <img src="img/61LrlhrIqUL._AC_UF894,1000_QL80_.jpg" alt="Torta de Halloween">
+            <h3>Torta Halloween</h3>
+            <p>Cereza y decoracion.</p>
+            <button type="button" class="btnDetalle">Ver detalle</button>
+            <button type="button" class="btnAgregar">Agregar</button>
+        </article>
+
+        <article class="producto" data-nombre="navidad" data-precio="22000" data-desc="Torta navidena con relleno de frutas.">
+            <img src="img/images (3).jpeg" alt="Torta de Navidad">
+            <h3>Torta Navidad</h3>
+            <p>Especial de fiestas</p>
+            <button type="button" class="btnDetalle">Ver detalle</button>
+            <button type="button" class="btnAgregar">Agregar</button>
+        </article>
+    </section>
+
+    <section class="tarjeta" id="detalle">
+        <h2>Detalle de torta</h2>
+        <p>Selecciona una torta para mostrar su informacion</p>
+    </section>
+
+    <section class="tarjeta">
+        <h2>Lista seleccionada</h2>
+        <p>Se agregan tortas usando JavaScript y se pueden eliminar</p>
+        <ul id="listaPedido"></ul>
+        <p id="total">Total: $0</p>
+    </section>
+
+</main>
+
+<script src="js/app.js"></script>
+</body>
+</html>
